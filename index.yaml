@@ -5298,9 +5298,9 @@ entries:
     version: 0.0.1
   - apiVersion: v2
     appVersion: 0.0.0
-    created: "2026-12-21T15:37:21.650607372Z"
+    created: "2026-12-21T17:14:26.473030471Z"
     description: Standalone Deployment (Operatorless)
-    digest: ef8d188ed21f59660a86c4111efc8ba8664a6b1be5e8f9d54240a364498b4145
+    digest: f98d614170f63b5105c3762a288025b74fd61d612d211663fc7e7227790225ba
     name: oligo
     type: application
     urls:
@@ -5967,4 +5967,4 @@ entries:
     urls:
     - https://oligocybersecurity.github.io/helm-chart-repo/helm-chart-sources/oligo-operator-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-21T15:37:30.027922Z"
+generated: "2026-12-21T17:14:26.469172124Z"
