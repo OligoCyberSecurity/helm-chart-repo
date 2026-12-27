@@ -5328,6 +5328,16 @@ entries:
     version: 0.0.0
   oligo-operator:
   - apiVersion: v2
+    appVersion: 1.14.8
+    created: "2026-12-27T15:21:35.886367678Z"
+    description: Operator Deployment
+    digest: f21fb77c7977ccd9f4751db0ee92be85f68adc0b83fbd79777bf2c4ec5fd6237
+    name: oligo-operator
+    type: application
+    urls:
+    - https://oligocybersecurity.github.io/helm-chart-repo/helm-chart-sources/oligo-operator-1.14.8.tgz
+    version: 1.14.8
+  - apiVersion: v2
     appVersion: 1.14.7
     created: "2026-12-20T15:25:59.033171902Z"
     description: Operator Deployment
@@ -5987,4 +5997,4 @@ entries:
     urls:
     - https://oligocybersecurity.github.io/helm-chart-repo/helm-chart-sources/oligo-operator-0.0.0.tgz
     version: 0.0.0
-generated: "2026-12-27T15:08:12.226976927Z"
+generated: "2026-12-27T15:21:35.885262893Z"
